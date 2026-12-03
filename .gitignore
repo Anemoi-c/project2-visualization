@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# LaTeX build products
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.toc
+
+# Course lecture PDFs (not my work — see note in README).
+# Delete the next line if you do want them in your private repository.
+task-sources/
