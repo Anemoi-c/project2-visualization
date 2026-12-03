@@ -12,12 +12,8 @@ venv/
 Thumbs.db
 desktop.ini
 
-# LaTeX build products
-report/*.aux
-report/*.log
-report/*.out
-report/*.synctex.gz
-report/*.toc
+# LaTeX report (kept locally for submission, not published to GitHub)
+report/
 
 # Course lecture PDFs (not my work — see note in README).
 # Delete the next line if you do want them in your private repository.

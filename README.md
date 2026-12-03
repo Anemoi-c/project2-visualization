@@ -46,9 +46,6 @@ main.py            supplied pipeline: loads Iris, splits, scales, fits, calls th
 tasks.py           the five functions written for this submission (four required + one extension hook)
 extension.py       Task 4 driver: reads the saved states, renders the gif and the summary figure
 data/              learning_states.npz (301 x (W, b)), learning_history.csv (301 epochs)
-report/report.tex  the report (XeLaTeX, compile on Overleaf)
-report/figs/       figures used by the report (copied from outputs/, plus pipeline.png)
-report/make_pipeline.py  regenerates figs/pipeline.png (the overview illustration)
 task-sources/      lecture PDFs for Tasks 1-4
 outputs/           generated figures (created on first run)
 ```
@@ -91,6 +88,4 @@ What it makes visible:
 
 ## Report
 
-`report/report.tex` uses the SZU template. Upload `report/` to Overleaf and compile with **XeLaTeX** (the template
-loads `fontspec`/`xeCJK`). Regenerate the illustrations with `python main.py --completed && python extension.py`
-followed by `cp outputs/*.png report/figs/` and `python report/make_pipeline.py`.
+The written report is kept locally for submission and is not published in this repository.
