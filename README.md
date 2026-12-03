@@ -1,9 +1,14 @@
 # Project 2 · Classifier visualization — submission
 
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
+[![matplotlib](https://img.shields.io/badge/matplotlib-3.6%2B-orange.svg)](requirements.txt)
+
 Matplotlib views of fitted classifiers on the Iris data: two 2D comparisons, two 3D views of a binary
 decision surface, and an extension that replays the training run as an animation.
 
 Figures are regenerated from source; nothing in `outputs/` is hand-edited.
+
+Repository: <https://github.com/Anemoi-c/project2-visualization>
 
 | Task | Lecture pages | Function(s) | Output |
 | --- | --- | --- | --- |
